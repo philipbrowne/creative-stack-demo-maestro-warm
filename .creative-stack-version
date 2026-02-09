@@ -1,0 +1,14 @@
+{
+  "createdAt": "2026-02-08T15:01:25.761Z",
+  "cliVersion": "1.0.0",
+  "template": {
+    "id": "maestro-warm",
+    "structure": "maestro",
+    "style": "warm"
+  },
+  "client": {
+    "name": "Sofia Martinez",
+    "slug": "sofiamartinez"
+  },
+  "coreVersion": "1.0.0"
+}

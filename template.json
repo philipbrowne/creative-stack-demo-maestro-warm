@@ -1,0 +1,36 @@
+{
+  "id": "maestro-warm",
+  "name": "Maestro Warm",
+  "description": "Balanced multi-page site with warm, accessible design. Calendar-driven with full gallery, services, and credits support.",
+  "structure": "maestro",
+  "style": "warm",
+  "version": "1.0.0",
+  "inspiration": ["Sheku Kanneh-Mason", "Hilary Hahn"],
+  "bestFor": ["instrumentalists", "vocalists", "conductors", "ensembles"],
+  "features": [
+    "multi-page-navigation",
+    "events-calendar",
+    "photo-gallery",
+    "services-showcase",
+    "credits-repertoire",
+    "contact-form",
+    "theme-switcher",
+    "audio-player"
+  ],
+  "routes": [
+    "/",
+    "/about",
+    "/events",
+    "/listen",
+    "/gallery",
+    "/services",
+    "/credits",
+    "/contact"
+  ],
+  "recommendedThemes": [
+    "forest-gold",
+    "noir-gold",
+    "espresso-cream",
+    "warm-terracotta"
+  ]
+}
